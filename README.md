@@ -1,2 +1,0 @@
-# testportfolio
-testovacie portfolio
